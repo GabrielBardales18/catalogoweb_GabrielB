@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-from domain.entities.producto import Producto
-from domain.repositories.producto_repository import ProductoRepository
-from infrastructure.db.models.producto_model import ProductoModel
+from app.domain.entities.producto import Producto
+from app.domain.repositories.producto_repository import ProductoRepository
+from app.infrastructure.db.models.producto_model import ProductoModel
 
 
 class ProductoRepositoryImpl(ProductoRepository):

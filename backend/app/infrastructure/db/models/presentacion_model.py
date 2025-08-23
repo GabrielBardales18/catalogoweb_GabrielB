@@ -1,6 +1,6 @@
 # infrastructure/db/models/presentacion_model.py
 from sqlalchemy import Column, Integer, String
-from infrastructure.db.base import Base
+from app.infrastructure.db.base import Base
 
 class PresentacionModel(Base):
     __tablename__ = "presentaciones"

@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-from domain.entities.categoria import Categoria
-from domain.repositories.categoria_repository import CategoriaRepository
-from infrastructure.db.models.categoria_model import CategoriaModel
+from app.domain.entities.categoria import Categoria
+from app.domain.repositories.categoria_repository import CategoriaRepository
+from app.infrastructure.db.models.categoria_model import CategoriaModel
 
 
 class CategoriaRepositoryImpl(CategoriaRepository):

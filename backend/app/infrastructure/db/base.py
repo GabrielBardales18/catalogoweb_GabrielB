@@ -5,7 +5,7 @@ from sqlalchemy.orm import sessionmaker
 import os
 
 # URL de conexión a PostgreSQL (usar variables de entorno)
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://user:password@localhost:5432/tu_db")
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:gobo1807@localhost:5432/catalogo")
 
 engine = create_engine(DATABASE_URL)
 

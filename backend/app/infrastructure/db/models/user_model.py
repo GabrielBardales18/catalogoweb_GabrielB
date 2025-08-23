@@ -1,6 +1,6 @@
 # infrastructure/db/models/user_model.py
 from sqlalchemy import Column, Integer, String
-from infrastructure.db.base import Base
+from app.infrastructure.db.base import Base
 
 class UserModel(Base):
     __tablename__ = "users"

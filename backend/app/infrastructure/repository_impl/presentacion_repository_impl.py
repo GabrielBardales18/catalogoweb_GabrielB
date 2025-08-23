@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-from domain.entities.presentacion import Presentacion
-from domain.repositories.presentacion_repository import PresentacionRepository
-from infrastructure.db.models.presentacion_model import PresentacionModel
+from app.domain.entities.presentacion import Presentacion
+from app.domain.repositories.presentacion_repository import PresentacionRepository
+from app.infrastructure.db.models.presentacion_model import PresentacionModel
 
 
 class PresentacionRepositoryImpl(PresentacionRepository):

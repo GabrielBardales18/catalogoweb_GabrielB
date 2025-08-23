@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 from typing import List, Optional
 from app.domain.entities.categoria import Categoria
 
-class ICategoriaRepository(ABC):
+class CategoriaRepository(ABC):
 
     @abstractmethod
     def add(self, categoria: Categoria) -> Categoria:

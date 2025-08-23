@@ -1,8 +1,7 @@
 from sqlalchemy.orm import Session
-from domain.entities.user import User
-from domain.repositories.user_repository import UserRepository
-from infrastructure.db.models.user_model import UserModel
-
+from app.domain.entities.user import User
+from app.domain.repositories.user_repository import UserRepository   
+from app.infrastructure.db.models.user_model import UserModel
 
 class UserRepositoryImpl(UserRepository):
     def __init__(self, db: Session):

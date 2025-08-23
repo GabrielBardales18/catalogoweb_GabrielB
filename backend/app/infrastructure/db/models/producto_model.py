@@ -1,7 +1,7 @@
 # infrastructure/db/models/producto_model.py
 from sqlalchemy import Column, Integer, String, ForeignKey, Float
 from sqlalchemy.orm import relationship
-from infrastructure.db.base import Base
+from app.infrastructure.db.base import Base
 
 class ProductoModel(Base):
     __tablename__ = "productos"
